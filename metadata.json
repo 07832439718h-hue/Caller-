@@ -1,0 +1,6 @@
+{
+  "name": "OffGrid Mesh",
+  "description": "محاكي معمارية الشبكات المحلية بدون إنترنت والاتصال الصوتي المباشر P2P مع تشفير طرف لطرف وتوجيه الرسائل بالتخزين وإعادة الإرسال.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
